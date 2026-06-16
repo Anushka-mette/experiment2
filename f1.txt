@@ -1,1 +1,5 @@
-hello from main and branch2
+
+good-afternoon
+practicing for git exam!
+
+
